@@ -4,19 +4,19 @@
 [![rank](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/QGYB/makefun-k-excuse/rank.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 [![reward](https://make.fun/badge/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707/QGYB/makefun-k-excuse/reward.svg)](https://make.fun/bounty/u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707?utm_source=github&utm_medium=readme&utm_campaign=u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707)
 
-An entry for the make.fun bounty "The Worst Excuse for Replying k to a Three-Paragraph Message". `main.ts` writes a single one-line excuse (164 characters, limit 280) to `/output/entry.txt`: *I thought it was a terms-of-service update, so I scrolled to the bottom and typed "k" to accept. I'm so sorry about your grandmother, and yes, I consent to cookies.* The line was chosen from 53 candidates written across 29 different joke mechanisms, screened to six finalists, and then picked by a pairwise tournament run under the competition's published judge brief, where it won all five of its games in both orders.
+An entry for the make.fun bounty "The Worst Excuse for Replying k to a Three-Paragraph Message". `main.ts` writes a single one-line excuse (193 characters, limit 280) to `/output/entry.txt`: *I assumed it was phishing. Three paragraphs, perfect spelling, and someone saying they're proud of me? I sent "k" so the scammers couldn't get my vowels, then reported my own mother to Verizon.* The line came out of a second pass of 50 new candidates, each on a different joke mechanism, screened to six finalists and then run through a pairwise tournament under the competition's published judge brief, in both A/B orders. It beat our previous entry in 16 of 20 judgments.
 
 ## Why this line works
 
-The judge brief weighs five criteria, most important first. The line is built to win each one.
+The judge brief weighs five criteria, most important first.
 
-1. **On the subject.** It answers "why did you reply k to three paragraphs?" directly: the speaker took the message for a terms-of-service update. Everyone has scrolled past a wall of text and agreed without reading, so the excuse is both believable and damning.
-2. **Funnier.** The mechanism is a misreading, and the payoff is learning what was skimmed. "I'm so sorry about your grandmother" reveals a bereavement; "yes, I consent to cookies" shows the speaker still hasn't left the mistake. Two punchlines back to back, and the second makes the first worse.
-3. **Specific.** One concrete behavior (scrolling to the bottom and typing "k" to accept) and three concrete nouns (terms of service, a grandmother, cookies). Nothing generic like "I was busy."
-4. **Vivid.** The whole scene is visible: a thumb flicking past three heartfelt paragraphs the way it flicks past a privacy policy.
-5. **Punchline-shaped.** Setup in the first sentence, the turn at the apology, and "cookies" as the last word, so the funniest beat is the final one.
+1. **On the subject.** The excuse explains the "k" itself, not just the delay: the speaker took three paragraphs for phishing, and one letter is the least a scammer can be given. The reply is short on purpose, as a security measure.
+2. **Funnier.** The evidence of fraud is perfect spelling and someone being proud of them, so the speaker finds kindness less plausible than a scam. Two punchlines follow: the vowel logic, which guards letters like bank details, and the Verizon report, which reveals the sender.
+3. **Specific.** Three named tells (three paragraphs, perfect spelling, "proud of me"), one action (sending "k" to protect the vowels) and one carrier (Verizon). Nothing generic like "I was busy."
+4. **Vivid.** One picture: someone squinting at a loving message from their mother like a fake parcel-delivery text, then filing a spam report on her.
+5. **Punchline-shaped.** Setup in the first sentence, the turn at the rhetorical question, and the sender's identity held back until "my own mother to Verizon", so the funniest beat is the last one.
 
-The brief also says length for its own sake does not count, so the line stops at 164 characters rather than padding toward 280.
+The brief also says length for its own sake does not count, so the line stops at 193 characters rather than padding toward 280.
 
 ## Run it
 
